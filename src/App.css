@@ -1,0 +1,104 @@
+.head{
+  background-color: #c2d981;
+  width:200px;
+  margin: auto;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1, h2 {
+  color: #333;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.option {
+  background: #f0f0f0;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: #dcdcdc;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.result {
+  margin-top: 20px;
+}
+
+.option {
+  background: #f0f0f0;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option:hover {
+  background: #e0e0e0;
+}
+
+.option.correct {
+  background: #c8e6c9; /* green */
+  border: 2px solid #2e7d32;
+  color: #2e7d32;
+}
+
+.option.wrong {
+  background: #ffcdd2; /* red */
+  border: 2px solid #c62828;
+  color: #c62828;
+}
+
+.review-item {
+  text-align: left;
+  margin: 10px 0;
+}
+
+.review-item .correct {
+  color: green;
+  font-weight: bold;
+}
+
+.review-item .wrong {
+  color: red;
+  font-weight: bold;
+}
